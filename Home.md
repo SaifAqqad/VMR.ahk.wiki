@@ -9,7 +9,7 @@
     ```ahk
         voicemeeter.login()
     ```
-4. The `VMR` object will have two arrays, `bus` and `strip`, The length of each array is determined by your Voicemeeter version (VM, VM Banana or VM Potato), [more info here](./bus_strip_arrays.md/#Remarks).
+4. The `VMR` object will have two arrays, `bus` and `strip`, The length of each array is determined by your Voicemeeter version (VM, VM Banana or VM Potato), [more info here](./bus_strip_arrays.md).
     
     You can use the [bus/strip methods](#bus%2Fstrip%20methods) through these arrays:
     ```ahk
