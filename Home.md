@@ -11,7 +11,29 @@
     ```
 4. The `VMR` object will have two arrays, `bus` and `strip`, The [length of each array]() is determined by your Voicemeeter version (VM, VM Banana or VM Potato) .
     
-    You can use the [bus/strip methods]() through these arrays:
+    You can use the [bus/strip methods](#bus%2Fstrip%20methods) through these arrays:
     ```ahk
         voicemeeter.bus[1].setMute(True)
     ```
+## VMR Object
+* [login](./login.md)
+* [logout](./logout.md)
+* [restart](./restart.md)
+* [getType](./getType.md)
+## bus/strip methods
+* Gain methods
+    * [setGain](./setGain.md)
+    * [getGain](./getGain.md)
+    * [getGainPercentage](./getGainPercentage.md)
+    * [incGain](./incGain.md)
+    * [decGain](./decGain.md)
+* Mute methods
+    * [setMute](./setMute.md)
+    * [getMute](./getMute.md)
+    * [toggleMute](./toggleMute.md)
+* Device methods
+    * [setDevice](./setDevice.md)
+    * [getDevice](./getDevice.md)
+* Generic parameter methods
+    * [setParameter](./setParameter.md)
+    * [getParameter](./getParameter.md)
