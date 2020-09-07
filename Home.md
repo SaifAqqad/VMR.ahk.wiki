@@ -18,7 +18,7 @@
 ## VMR Object
 * <details><summary>bus/strip arrays</summary>
 
-    # bus/strip arrays
+    ## bus/strip arrays
     #### These arrays are used to access [bus/strip methods]() to retrieve and change their parameters.
 
     ```ahk
@@ -57,7 +57,7 @@
 
 * <details><summary>login</summary>
 
-    # `login()`
+    ## `login()`
     #### loads VoiceMeeter's Library and calls VM's login function 
     ```ahk
         voicemeeter.login()
@@ -68,7 +68,7 @@
 
 * <details><summary>restart</summary>
 
-    # `restart()`
+    ## `restart()`
     #### Restarts VoiceMeeter's Audio Engine and refetches devices lists 
     ```ahk
         voicemeeter.restart()
@@ -77,7 +77,7 @@
 
 * <details><summary>getType</summary>
 
-    # `getType()`
+    ## `getType()`
     #### Returns Voicemeeter version/type
     ```ahk
        vmType := voicemeeter.getType()
@@ -94,7 +94,7 @@
 * Gain methods
     * <details><summary>setGain</summary>
 
-        # `setGain(gain)`
+        ## `setGain(gain)`
         #### Sets the bus/strip's gain to a specific dB value 
         ## Parameters
         `gain` : gain value in dB (range between -60.0 and 12.0)
@@ -107,7 +107,7 @@
 
     * <details><summary>getGain</summary>
 
-        # `getGain()`
+        ## `getGain()`
         #### Returns the bus/strip's current gain value in dB 
         ## Example
         ```ahk
@@ -118,7 +118,7 @@
 
     * <details><summary>getGainPercentage</summary>
 
-        # `getGainPercentage()`
+        ## `getGainPercentage()`
         #### Returns the bus/strip's current gain value as a scalar percentage
         ## Example
         ```ahk
@@ -129,7 +129,7 @@
     
     * <details><summary>incGain</summary>
 
-        # `incGain()`
+        ## `incGain()`
         #### Increases the bus/strip's gain by 1.2 dB
         ## Example
         ```ahk
@@ -140,7 +140,7 @@
 
     * <details><summary>decGain</summary>
 
-        # `decGain()`
+        ## `decGain()`
         #### Decreases the bus/strip's gain by 1.2 dB
         ## Example
         ```ahk
@@ -152,7 +152,7 @@
 * Mute methods
     * <details><summary>setMute</summary>
 
-        # `setMute(mute)`
+        ## `setMute(mute)`
         #### Sets the bus/strip's mute state
         ## Parameters
         `mute` : boolean (`true` / `1` -> mute ; `false` / `0` -> unmute)
@@ -165,7 +165,7 @@
 
     * <details><summary>getMute</summary>
 
-        # `getMute()`
+        ## `getMute()`
         #### Returns the bus/strip's current mute state 
         ## Example
         ```ahk
@@ -176,7 +176,7 @@
 
     * <details><summary>toggleMute</summary>
 
-        # `toggleMute()`
+        ## `toggleMute()`
         #### Toggles the bus/strip's mute state
         ## Example
         ```ahk
@@ -188,7 +188,7 @@
 * Device methods
     * <details><summary>setDevice</summary>
 
-        # `setDevice(name, driver)`
+        ## `setDevice(name, driver)`
         #### Sets the bus/strip's audio device
         ## Parameters
         `name` : The audio device's name or any part of it
@@ -203,7 +203,7 @@
 
     * <details><summary>getDevice</summary>
 
-        # `getDevice()`
+        ## `getDevice()`
         #### Returns the bus/strip's current audio device
         ## Example
         ```ahk
@@ -214,7 +214,7 @@
 * Generic parameter methods
     * <details><summary>setParameter</summary>
 
-        # `setParameter(parameter, value)`
+        ## `setParameter(parameter, value)`
         #### Sets the bus/strip's specified parameter to a value
         ## Parameters
         `parameter` : The name of a parameter (see [VM docs](https://download.vb-audio.com/Download_CABLE/VoicemeeterRemoteAPI.pdf))
@@ -229,7 +229,7 @@
 
     * <details><summary>getParameter</summary>
 
-        # `getParameter(parameter)`
+        ## `getParameter(parameter)`
         #### Returns the bus/strip's specified parameter's value
         ## Parameters
         `parameter` : The name of a parameter (see [VM docs](https://download.vb-audio.com/Download_CABLE/VoicemeeterRemoteAPI.pdf))
