@@ -19,7 +19,7 @@
 * <details><summary>bus/strip arrays</summary>
 
     ## bus/strip arrays
-    #### These arrays are used to access [bus/strip methods]() to retrieve and change their parameters.
+    #### These arrays are used to access [bus/strip methods](#busstrip-methods) to retrieve and change their parameters.
 
     ```ahk
         voicemeeter.bus[1]
